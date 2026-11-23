@@ -23,8 +23,12 @@ debug.py
 # 扩展打包产物 / 签名文件
 glados-checkin-extension-*.zip
 extension/*.zip
+/extension.zip
 *.crx
 *.pem
+
+# 扩展内置更新时的旧文件备份（由 updater 生成）
+extension/_backup/
 
 # 发布临时文件与日志
 SHA256SUMS.txt
